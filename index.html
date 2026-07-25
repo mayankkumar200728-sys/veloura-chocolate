@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELOURA | Crafted to Melt. Made to Remember.</title>
+    <meta name="description" content="Experience the world's finest handcrafted premium chocolates. Veloura offers dark, milk, and nut-infused luxury treats.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library for Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-links desktop-only">
+                <a href="#collections">Collections</a>
+                <a href="#about">Our Story</a>
+            </div>
+            
+            <div class="logo">
+                <h1>VELOURA</h1>
+            </div>
+
+            <div class="nav-icons">
+                <a href="#" id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" class="wishlist-icon"><i class="fa-regular fa-heart"></i></a>
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+            <span class="sub-heading">The Art of Fine Cocoa</span>
+            <h2 class="main-title">Crafted to melt.<br>Made to remember.</h2>
+            <div class="hero-btns">
+                <a href="#collections" class="btn btn-gold">Shop Now</a>
+                <a href="#about" class="btn btn-outline">Explore Collection</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section id="collections" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="title-gold">The Collections</h2>
+                <p>Pure indulgence in every bite.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?auto=format&fit=crop&q=80&w=800" alt="Dark Chocolate">
+                        <div class="product-overlay">
+                            <button class="btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Noir 85% Dark</h3>
+                        <p class="price">₹1,250</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&q=80&w=800" alt="Almond Gold">
+                        <div class="product-overlay">
+                            <button class="btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sicilian Almond</h3>
+                        <p class="price">₹1,450</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1542841791-1925b02a2bcc?auto=format&fit=crop&q=80&w=800" alt="Hazelnut Bliss">
+                        <div class="product-overlay">
+                            <button class="btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Velvet Hazelnut</h3>
+                        <p class="price">₹1,600</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1559143154-340698188151?auto=format&fit=crop&q=80&w=800" alt="Pistachio">
+                        <div class="product-overlay">
+                            <button class="btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Persian Pistachio</h3>
+                        <p class="price">₹1,850</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Veloura (USP) -->
+    <section class="usp-section">
+        <div class="container grid-3">
+            <div class="usp-item" data-aos="zoom-in">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Ethical Cocoa</h3>
+                <p>Sourced from sustainable farms in Ghana and Ecuador.</p>
+            </div>
+            <div class="usp-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <h3>Handcrafted</h3>
+                <p>Every bar is tempered and molded by master chocolatiers.</p>
+            </div>
+            <div class="usp-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-box-open"></i>
+                <h3>Bespoke Gifting</h3>
+                <p>Signature velvet boxes for your most precious moments.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section">
+        <div class="container grid-2">
+            <div class="about-img" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1549007994-cb92cfd7d4d8?auto=format&fit=crop&q=80&w=1000" alt="Chocolate Making">
+            </div>
+            <div class="about-text" data-aos="fade-left">
+                <h2 class="title-gold">The Veloura Heritage</h2>
+                <p>Founded with a passion for the sublime, Veloura redefines the luxury chocolate experience. We believe that chocolate is not just a confection, but a medium of art.</p>
+                <p>Our beans are selected for their distinct profiles, then roasted to perfection to unlock deep, complex notes that linger long after the first bite.</p>
+                <a href="#" class="btn-link">Our Full Story <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section">
+        <div class="container">
+            <h2 class="title-gold text-center">Frequently Asked</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer international shipping? <i class="fa-solid fa-plus"></i></div>
+                    <div class="faq-answer">Currently, we deliver across India with temperature-controlled logistics to ensure your chocolates arrive perfectly.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Are Veloura chocolates vegan? <i class="fa-solid fa-plus"></i></div>
+                    <div class="faq-answer">Our Noir collection (70% and above) is naturally vegan. Look for the 'V' symbol on product pages.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section section" id="contact">
+        <div class="container">
+            <div class="glass-card">
+                <h2 class="title-gold">Join the Elite Circle</h2>
+                <p>Subscribe for exclusive launches and invitations to private tastings.</p>
+                <form class="contact-form">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit" class="btn btn-gold">Join Now</button>
+                </form>
+                <div class="contact-info">
+                    <span><i class="fa-solid fa-phone"></i> +91 XXXXX XXXXX</span>
+                    <span><i class="fa-solid fa-envelope"></i> hello@veloura.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>VELOURA</h2>
+                <p>Crafted to melt. Made to remember.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">Collections</a>
+                <a href="#">Corporate Gifting</a>
+                <a href="#">Sustainability</a>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 VELOURA LUXURY CONFECTIONERY. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
